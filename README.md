@@ -10,13 +10,9 @@
   <img src="./id-dashboard.svg?v=1" alt="ID badge and dashboard" width="100%"/>
 </p>
 
-## 🚀 Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🤖 **Smart Incident Management Platform** | Incident management platform with an LLM/RAG agent | Python, FastAPI, React, Azure, AKS, ArgoCD, GitHub Actions |
-| 🔄 **GitOps with ArgoCD** | Multi-environment Kubernetes delivery | Kubernetes, ArgoCD, Helm |
-| ⚙️ **DevOps CI/CD pipeline** | Code-to-production pipeline for a Spring + Angular app | Maven, Jenkins, SonarQube, Docker, Grafana |
+<p align="center">
+  <a href="https://github.com/amenilouati?tab=repositories"><img src="./projects.svg?v=1" alt="Featured projects" width="100%"/></a>
+</p>
 
 ## 🌃 Contributions
 
